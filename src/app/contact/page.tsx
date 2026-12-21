@@ -33,7 +33,7 @@ export default function Contact() {
           </div>
           <div><dt>LinkedIn</dt><dd><a href={person.linkedin}>{person.linkedinLabel}</a></dd></div>
           <div><dt>GitHub</dt><dd><a href={person.github}>{person.githubLabel}</a></dd></div>
-          <div><dt>Résumé</dt><dd><a href={person.resume}>Download the PDF</a></dd></div>
+          <div><dt>Résumé</dt><dd><Link href="/resume">Read it here</Link> or <a href={person.resume} download>download the PDF</a></dd></div>
           <div><dt>Swarvani</dt><dd>Want a demo or our pitch deck? Check <Link href="/startup">the startup page</Link> or {startup.hrefLabel}.</dd></div>
           <div><dt>Where</dt><dd>{person.place} ({person.timezone}). It&apos;s <LocalTime /> here now.</dd></div>
         </dl>

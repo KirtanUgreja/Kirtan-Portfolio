@@ -269,3 +269,24 @@ mark.kw-tag { margin-left: 8px; font-size: 14px; font-weight: 600; }
 .card-text { font-size: 15px; line-height: 1.5; color: var(--ink-2); margin-top: 2px !important; }
 .card-shut { font-size: 14px; line-height: 1.5; color: var(--ink-3); }
 .card-link { display: inline-block; margin-top: 4px; font-size: 15px; font-weight: 500; }
+
+/* ── résumé: the same text as the PDF, on a sheet ── */
+.cv-actions { margin: 0 0 24px; }
+.cv { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 32px; font-size: 16px; line-height: 1.55; }
+.cv p { margin: 0; }
+.cv-name { font-size: 28px; font-weight: 650; line-height: 1.15; letter-spacing: -.02em; }
+.cv .role { margin-top: 4px; font-weight: 500; }
+.cv .contact { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 2px 16px; font-size: 15px; color: var(--ink-2); }
+.cv .summary { margin-top: 16px; }
+.cv h2 { margin: 30px 0 0; padding-bottom: 6px; border-bottom: 1px solid var(--line); font-size: 18px; }
+.cv .item { display: block; padding: 0; border: 0; margin-top: 16px; }
+.cv h3 { margin: 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; font-size: 16px; font-weight: 650; line-height: 1.45; }
+.cv h3 .as { font-weight: 400; }
+.cv h3 .when { padding: 0; font-weight: 400; font-size: 14px; line-height: 1.65; white-space: normal; }
+.cv ul { margin: 4px 0 0; padding-left: 18px; }
+.cv li { margin-top: 3px; }
+.cv li::marker { color: var(--ink-3); }
+.cv .item > p { margin-top: 2px; color: var(--ink-2); }
+.cv .skills p { margin-top: 8px; color: var(--ink-2); }
+.cv .skills b { color: var(--ink); font-weight: 650; }
+@media (max-width: 560px) { .cv { padding: 22px 18px; } }

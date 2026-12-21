@@ -29,6 +29,10 @@ export const PAGES = {
     title: 'Contact: Custom Software and Technical Co-founder',
     description: 'Email Kirtan Ugreja, an AI engineer in Gujarat, India, about custom software, an idea you want built, or a technical co-founder for your startup.',
   },
+  '/resume': {
+    title: 'Résumé',
+    description: 'Résumé of Kirtan Ugreja, AI engineer and co-founder of Swarvani AI: experience, projects, skills and education. Read it online or download the PDF.',
+  },
 } as const;
 export type Path = keyof typeof PAGES;
 

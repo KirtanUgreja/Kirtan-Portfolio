@@ -24,6 +24,7 @@ export default function SiteFooter() {
           <ul>
             <li><Link href="/">Home</Link></li>
             {nav.map((n) => <li key={n.href}><Link href={n.href}>{n.label}</Link></li>)}
+            <li><Link href="/resume">Résumé</Link></li>
           </ul>
         </nav>
         <div className="foot-col">
@@ -31,7 +32,6 @@ export default function SiteFooter() {
           <ul>
             <li><a rel="me" href={person.github}>GitHub</a></li>
             <li><a rel="me" href={person.linkedin}>LinkedIn</a></li>
-            <li><a href={person.resume}>Résumé (PDF)</a></li>
             <li><a href={footer.swarvaniHref}>swarvani.com</a></li>
           </ul>
         </div>

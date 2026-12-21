@@ -27,7 +27,7 @@ export default function Home() {
           <a className="btn btn-primary" href={`mailto:${person.email}`}>Email me</a>
           <a href={person.linkedin}>LinkedIn</a>
           <a href={person.github}>GitHub</a>
-          <a href={person.resume}>Résumé (PDF)</a>
+          <Link href="/resume">Résumé</Link>
         </p>
         <p className="open-to"><Rich text={openTo} /></p>
         <p className="aside"><Link href="/play">{intro.game}</Link></p>
