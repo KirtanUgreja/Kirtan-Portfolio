@@ -56,6 +56,8 @@ const uni = (name: string) => ({ '@type': 'CollegeOrUniversity', name });
 const me = {
   '@type': 'Person', '@id': ME, name: person.name, alternateName: ['Ugreja Kirtan', 'KirtanUgreja'], givenName: 'Kirtan', familyName: 'Ugreja', url: url('/'), mainEntityOfPage: { '@id': `${SITE}/#page` },
   email: `mailto:${person.email}`, jobTitle: 'AI Engineer and Co-founder', description: `${person.name} is an AI engineer in Gujarat, India, and co-founder of Swarvani AI.`,
+  // other people share the name (a YouTube channel and a second LinkedIn aren't this one)
+  disambiguatingDescription: 'Computer Engineering student at CHARUSAT University, co-founder of Swarvani AI and maker of blunder.guru',
   address: { '@type': 'PostalAddress', addressRegion: 'Gujarat', addressCountry: 'IN' },
   sameAs: [person.github, person.linkedin, 'https://huggingface.co/kirtanUgreja'],
   worksFor: { '@id': ORG }, affiliation: uni('CHARUSAT University'), alumniOf: uni('Parul University'),
