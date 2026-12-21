@@ -29,8 +29,8 @@ export default function SiteFooter() {
         <div className="foot-col">
           <p className="foot-h">Elsewhere</p>
           <ul>
-            <li><a href={person.github}>GitHub</a></li>
-            <li><a href={person.linkedin}>LinkedIn</a></li>
+            <li><a rel="me" href={person.github}>GitHub</a></li>
+            <li><a rel="me" href={person.linkedin}>LinkedIn</a></li>
             <li><a href={person.resume}>Résumé (PDF)</a></li>
             <li><a href={footer.swarvaniHref}>swarvani.com</a></li>
           </ul>

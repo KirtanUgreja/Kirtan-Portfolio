@@ -14,7 +14,7 @@ export default function EmailStatus({ email, idle, idleNarrow }: { email: string
   return (
     <p className="copy-status" role="status" data-state={state} data-n={n}>
       {state === 'ok' ? <>Copied <strong>{email}</strong> to your clipboard.</>
-        : state === 'fail' ? <>Your browser didn&apos;t allow the copy. The address is <strong>{email}</strong>.</>
+        : state === 'fail' ? <>Your browser blocked the copy. My email is <strong>{email}</strong>.</>
         : <><span className="wide-only">{idle}</span><span className="narrow-only">{idleNarrow}</span></>}
     </p>
   );

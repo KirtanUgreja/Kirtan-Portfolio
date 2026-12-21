@@ -3,6 +3,8 @@ import { Figtree, Newsreader } from 'next/font/google';
 import KiteSky from '@/components/KiteSky';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
+import { person } from '@/content/site';
+import { SITE } from '@/lib/seo';
 import { THEME_COLOR, THEME_SCRIPT } from '@/lib/theme';
 import './globals.css';
 
@@ -10,12 +12,11 @@ import './globals.css';
 const sans = Figtree({ subsets: ['latin'], variable: '--font-sans', display: 'swap' });
 const serif = Newsreader({ subsets: ['latin'], style: ['italic'], weight: ['400'], variable: '--font-serif', display: 'swap' });
 
-const description = 'Kirtan Ugreja, AI engineer in Gujarat, India. He builds software end to end: open-source developer tools, a pharma manufacturing ERP, the chess-review site blunder.guru, and Swarvani AI, the startup he co-founded.';
-
 export const metadata: Metadata = {
-  title: { default: 'Kirtan Ugreja, co-founder of Swarvani AI', template: '%s · Kirtan Ugreja' },
-  description,
-  openGraph: { title: 'Kirtan Ugreja, co-founder of Swarvani AI', description, type: 'profile' },
+  metadataBase: new URL(SITE),
+  authors: [{ name: person.name, url: SITE }],
+  creator: person.name,
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
 };
 
 export const viewport: Viewport = {

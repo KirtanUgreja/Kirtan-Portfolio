@@ -1,6 +1,8 @@
 // Home: who I am, a punch line and one paragraph about me (first screen), a few of my projects with a link
 // to the rest, and my education. Everything is plain HTML. The kites are decoration: in the margins on wide
 // screens, above the name on phones.
+import JsonLd from '@/components/JsonLd';
+import { pageMeta } from '@/lib/seo';
 import Link from 'next/link';
 import InlineKite from '@/components/InlineKite';
 import ProjectItem from '@/components/ProjectItem';
@@ -8,10 +10,13 @@ import Rich from '@/components/Rich';
 import { INLINE } from '@/content/kites';
 import { education, intro, openTo, person, projects, selected, work } from '@/content/site';
 
+export const metadata = pageMeta('/');
+
 export default function Home() {
   const picks = selected.map((id) => projects.find((p) => p.id === id)!);
   return (
     <main id="main">
+      <JsonLd path="/" />
       <section className="col intro" aria-labelledby="name">
         <InlineKite spec={INLINE.home} />
         <h1 id="name">{person.name}</h1>

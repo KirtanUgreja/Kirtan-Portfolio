@@ -1,6 +1,7 @@
 // Contact: email first. Cutting the kite's string (in the margin on wide screens, above on phones)
 // copies my address; the Copy email button does the same for keyboards and screen readers.
-import type { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import { pageMeta } from '@/lib/seo';
 import Link from 'next/link';
 import CopyButton from '@/components/CopyButton';
 import EmailStatus from '@/components/EmailStatus';
@@ -10,14 +11,12 @@ import Rich from '@/components/Rich';
 import { INLINE } from '@/content/kites';
 import { contact, person, startup } from '@/content/site';
 
-export const metadata: Metadata = {
-  title: 'Contact',
-  description: `Email Kirtan Ugreja at ${person.email}, or find him on LinkedIn and GitHub.`,
-};
+export const metadata = pageMeta('/contact');
 
 export default function Contact() {
   return (
     <main id="main">
+      <JsonLd path="/contact" />
       <section className="col page-head" aria-labelledby="contact-title">
         <h1 id="contact-title"><span className="sr-only">{contact.title}: </span>{contact.punch} <em>{contact.punchEm}</em></h1>
         <p className="lead">{contact.lead}</p>
@@ -35,7 +34,7 @@ export default function Contact() {
           <div><dt>LinkedIn</dt><dd><a href={person.linkedin}>{person.linkedinLabel}</a></dd></div>
           <div><dt>GitHub</dt><dd><a href={person.github}>{person.githubLabel}</a></dd></div>
           <div><dt>Résumé</dt><dd><a href={person.resume}>Download the PDF</a></dd></div>
-          <div><dt>Swarvani</dt><dd>For a demo or our pitch deck, see <Link href="/startup">the startup page</Link> or {startup.hrefLabel}.</dd></div>
+          <div><dt>Swarvani</dt><dd>Want a demo or our pitch deck? Check <Link href="/startup">the startup page</Link> or {startup.hrefLabel}.</dd></div>
           <div><dt>Where</dt><dd>{person.place} ({person.timezone}). It&apos;s <LocalTime /> here now.</dd></div>
         </dl>
       </section>

@@ -236,8 +236,8 @@ export default function KiteGame({ facts, player = 'swarvani', id = 'game', titl
 
   const cutCount = open.length;
   const how = easy
-    ? 'Tap (or press Space) to start pulling, and again to let go. Your kite turns toward your pointer while it is loose.'
-    : 'Hold to pull: your kite darts where it points. Let go and it turns toward your pointer. Cross a string and pull to cut it.';
+    ? 'Tap (or press Space) to start pulling, and tap again to let go. When you let go, your kite turns toward your pointer.'
+    : 'Hold to pull and your kite shoots off where it points. Let go and it turns toward your pointer. Cross another string and pull to cut it.';
   // on a phone, while you play, the list shows only the answer you just got (or the next question)
   const focus = shown ?? facts.find((f) => !open.includes(f.id))?.id ?? facts[0].id;
   return (
@@ -278,14 +278,14 @@ export default function KiteGame({ facts, player = 'swarvani', id = 'game', titl
             <div className="veil">
               <p className="veil-title">Kai po che!</p>
               <p className="veil-text">
-                {neighbours ? 'The neighbours cut the rest for you. Every answer is open beside the sky.'
-                  : cutCount === total ? `You cut all ${total}. Every answer is open beside the sky.` : 'Every answer is open beside the sky.'}
+                {neighbours ? 'The neighbours cut the rest for you. All the answers are open in the list.'
+                  : cutCount === total ? `You cut all ${total}. All the answers are open in the list.` : 'All the answers are open in the list.'}
               </p>
               <button type="button" className="btn" onClick={play}>Play again</button>
             </div>
           )}
           {phase === 'off' && (
-            <div className="veil"><p className="veil-text">This browser can&apos;t run the game (it needs WebGL). Every answer is in the list.</p></div>
+            <div className="veil"><p className="veil-text">Your browser can&apos;t run the game (it needs WebGL), but all the answers are in the list.</p></div>
           )}
         </div>
         <p id={`${id}-how`} className="sr-only">{how}</p>
@@ -309,7 +309,7 @@ export default function KiteGame({ facts, player = 'swarvani', id = 'game', titl
                         {isShown && f.href && <a className="card-link" href={f.href}>{f.linkLabel ?? 'More'}</a>}
                       </>
                     ) : (
-                      <p className="card-shut">Cut this kite to read the answer.</p>
+                      <p className="card-shut">Cut this kite to get the answer.</p>
                     )}
                   </div>
                 </li>

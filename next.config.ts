@@ -5,7 +5,10 @@ const nextConfig: NextConfig = {
     devIndicators: false, // the dev-only 'N' badge covers text in screenshots
     // the startup page used to live at /swarvani
     async redirects() {
-        return [{ source: '/swarvani', destination: '/startup', permanent: true }];
+        return [
+            { source: '/swarvani', destination: '/startup', permanent: true },
+            { source: '/llm.txt', destination: '/llms.txt', permanent: true },
+        ];
     },
 };
 

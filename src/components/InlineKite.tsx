@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from 'react';
 import { person } from '@/content/site';
 import { CUT_EVENT, announceEmail, copyText } from '@/lib/copy';
 import { currentTheme, onTheme } from '@/lib/theme';
+import { afterPaint } from '@/lib/idle';
 import type { KiteSpec, KiteStage } from '@/kite/stage';
 
 const NARROW = '(max-width: 1179.98px)';
@@ -45,7 +46,9 @@ export default function InlineKite({ spec, className = '' }: { spec: KiteSpec; c
     const cutReq = () => stage?.cutFirst();
     const vis = () => stage?.setPaused(document.hidden);
     const offTheme = onTheme((t) => stage?.setNight(t === 'night'));
-    import('@/kite/stage').then(async ({ KiteStage }) => {
+    afterPaint().then(() => (gone ? null : import('@/kite/stage'))).then(async (mod) => {
+      if (!mod) return;
+      const { KiteStage } = mod;
       if (gone) return;
       try {
         stage = new KiteStage({ canvas, reduced, night: currentTheme() === 'night' });

@@ -1,19 +1,18 @@
 // Work: my jobs first (Swarvani links to its own page), then every project, best first. Private ones say
 // so and offer details by email. What I'm open to, at the top and the bottom.
-import type { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import { pageMeta } from '@/lib/seo';
 import Link from 'next/link';
 import ProjectItem from '@/components/ProjectItem';
 import Rich from '@/components/Rich';
 import { experience, openTo, person, projects, work } from '@/content/site';
 
-export const metadata: Metadata = {
-  title: 'Work',
-  description: "Kirtan Ugreja's work: co-founder of Swarvani AI, then projects including blunder.guru, d-design, Chess AR, Meeting Notes, a pharma ERP, SMS-GPT and teamagent.",
-};
+export const metadata = pageMeta('/work');
 
 export default function Work() {
   return (
     <main id="main">
+      <JsonLd path="/work" />
       <section className="col page-head" aria-labelledby="work-title">
         <h1 id="work-title">{work.title} <em>{work.titleEm}</em></h1>
         <p className="lead lead-s">{work.lead}</p>

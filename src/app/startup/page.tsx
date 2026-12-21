@@ -1,19 +1,18 @@
 // The startup: what Swarvani does, for whom, where it stands, and who is building it.
 // From the pitch deck and swarvani.com, without numbers or the raise. One startup, so one kite.
-import type { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import { pageMeta } from '@/lib/seo';
 import InlineKite from '@/components/InlineKite';
 import { INLINE } from '@/content/kites';
 import { person, startup } from '@/content/site';
 
-export const metadata: Metadata = {
-  title: 'Startup: Swarvani AI',
-  description: `${startup.line} ${startup.what}`,
-};
+export const metadata = pageMeta('/startup');
 
 export default function Startup() {
   const deck = `mailto:${person.email}?subject=${encodeURIComponent(startup.deckSubject)}`;
   return (
     <main id="main">
+      <JsonLd path="/startup" />
       <section className="col page-head" aria-labelledby="startup-title">
         <InlineKite spec={INLINE.startup} />
         <h1 id="startup-title">{startup.name}</h1>

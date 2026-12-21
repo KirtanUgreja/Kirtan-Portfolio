@@ -8,6 +8,7 @@ import { skyFor } from '@/content/kites';
 import { person } from '@/content/site';
 import { CUT_EVENT, announceEmail, copyText } from '@/lib/copy';
 import { currentTheme, onTheme } from '@/lib/theme';
+import { afterPaint } from '@/lib/idle';
 import type { KiteStage } from '@/kite/stage';
 
 const WIDE = '(min-width: 1180px)';
@@ -39,7 +40,9 @@ export default function KiteSky() {
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const canvases: Record<Side, HTMLCanvasElement | null> = { left: left.current, right: right.current };
     const ro = new ResizeObserver(() => { for (const s of SIDES) stages.current[s]?.resize(); });
-    import('@/kite/stage').then(async ({ KiteStage }) => {
+    afterPaint().then(() => (gone ? null : import('@/kite/stage'))).then(async (mod) => {
+      if (!mod) return;
+      const { KiteStage } = mod;
       if (gone) return;
       try {
         const night = currentTheme() === 'night';
