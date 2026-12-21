@@ -59,7 +59,7 @@ const me = {
 };
 const org = {
   '@type': 'Organization', '@id': ORG, name: startup.name, url: startup.href, description: startup.what, foundingDate: '2026-06',
-  founder: [{ '@id': ME }, { '@type': 'Person', name: 'Dhrumil Patel', jobTitle: 'Co-founder, business and growth' }],
+  founder: [{ '@id': ME }, { '@type': 'Person', name: 'Dhrumil Patel', jobTitle: 'Co-founder, business and growth', sameAs: ['https://www.linkedin.com/in/itechdp/'] }],
 };
 const site = { '@type': 'WebSite', '@id': WEB, url: url('/'), name: person.name, inLanguage: 'en', publisher: { '@id': ME } };
 

@@ -7,7 +7,7 @@
 //   (21 Dec 2026) for the diploma, 2021 to 2024.
 // - GitHub contributions: GitHub's calendar, 21 Dec 2025 to 20 Dec 2026.
 // Kirtan's calls (20 to 21 Dec 2026): Swarvani gets its own page and is not the home page's subject; name
-// Dhrumil Patel as co-founder (no LinkedIn link yet); offer the pitch deck; say he goes full-time after
+// Dhrumil Patel as co-founder; offer the pitch deck; say he goes full-time after
 // graduating in 2027; never say how many projects; one punch line per page, with "Things I've launched,
 // from a rooftop in Gujarat." on /work only; say he's open to ideas, co-founder roles and custom software.
 import type { Fact } from '@/components/KiteGame';
@@ -138,7 +138,7 @@ export const startup = {
   ],
   team: [
     { name: 'Kirtan Ugreja', role: 'Co-founder, product and technology', text: 'Builds the whole product: the AI, the web app, the cloud side and the security. Also decides the roadmap and the technical side.', href: 'https://www.linkedin.com/in/kirtan-ugreja/' },
-    { name: 'Dhrumil Patel', role: 'Co-founder, business and growth', text: 'Runs go-to-market: market research, reaching out to customers, pricing and partnerships.', href: '' },
+    { name: 'Dhrumil Patel', role: 'Co-founder, business and growth', text: 'Runs go-to-market: market research, reaching out to customers, pricing and partnerships.', href: 'https://www.linkedin.com/in/itechdp/' },
   ],
   deckText: "Want to see our pitch deck? Ask me and I'll send it over.",
   deckLabel: 'Request the pitch deck',
