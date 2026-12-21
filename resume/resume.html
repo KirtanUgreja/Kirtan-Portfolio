@@ -1,0 +1,96 @@
+<!doctype html>
+<!-- Source of public/kirtan-ugreja-resume.pdf. Facts come from src/content/site.ts. Rebuild: resume/build.sh -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kirtan Ugreja, Résumé</title>
+<meta name="author" content="Kirtan Ugreja">
+<meta name="description" content="Résumé of Kirtan Ugreja, AI engineer and co-founder of Swarvani AI">
+<style>
+@font-face { font-family: Figtree; src: url(figtree.woff2) format('woff2'); font-weight: 300 900; }
+@page { size: A4; margin: 14mm 17mm 12mm; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 400 9.7pt/1.42 Figtree, sans-serif; color: #1b1a19; }
+a { color: inherit; text-decoration: underline; text-decoration-color: #b9b7b0; text-underline-offset: 2px; text-decoration-thickness: .6pt; }
+h1 { font-size: 23pt; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; }
+.role { font-size: 11pt; font-weight: 500; margin-top: 1.2mm; }
+.contact { margin-top: 1.6mm; color: #55534d; font-size: 9.2pt; white-space: nowrap; }
+.contact a { margin-right: 3.4mm; }
+.contact span { margin-right: 3.4mm; }
+.summary { margin-top: 3.6mm; }
+h2 { font-size: 11pt; font-weight: 700; color: #C2185B; margin-top: 4.3mm; padding-bottom: .9mm; border-bottom: .6pt solid #d9d7d0; break-after: avoid; }
+.item { margin-top: 2.5mm; break-inside: avoid; }
+h3 { font-size: 10.2pt; font-weight: 650; display: flex; justify-content: space-between; gap: 6mm; }
+h3 .when { font-size: 9.3pt; font-weight: 400; color: #55534d; white-space: nowrap; }
+h3 .as { font-weight: 400; }
+ul { margin: .5mm 0 0 4.2mm; }
+li { margin-top: .45mm; padding-left: .6mm; }
+li::marker { color: #8a8880; }
+.tech { color: #55534d; }
+.item > p { margin-top: .4mm; }
+.skills p { margin-top: 1.1mm; }
+b { font-weight: 650; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Kirtan Ugreja</h1>
+  <p class="role">AI engineer and co-founder of Swarvani AI</p>
+  <p class="contact"><span>Gujarat, India</span> <a href="mailto:ugrejakirtan0@gmail.com">ugrejakirtan0@gmail.com</a> <a href="https://kirtanugreja.me">kirtanugreja.me</a> <a href="https://github.com/KirtanUgreja">github.com/KirtanUgreja</a> <a href="https://www.linkedin.com/in/kirtan-ugreja/">linkedin.com/in/kirtan-ugreja</a></p>
+</header>
+<p class="summary">I build software end to end: the AI, the web app, the cloud setup and the security. In 2026 I co-founded Swarvani AI. I've also made a live chess review site, an ERP for a pharma company and a few open-source tools.</p>
+
+<h2>Experience</h2>
+<div class="item">
+  <h3><span><a href="https://www.swarvani.com">Swarvani AI</a><span class="as">, Co-founder, product and technology</span></span> <span class="when">Jun 2026 to now</span></h3>
+  <ul>
+    <li>I build the whole product and decide the roadmap. Swarvani listens to a client meeting and makes a clickable prototype of the app while the client is still talking.</li>
+    <li>Built live transcription that follows Hindi, Gujarati, English or a mix of them, and pulls out what the client needs.</li>
+    <li>Built the AI agents that make the web app page by page during the meeting, then write the scope once it's over.</li>
+    <li>Ran the public beta from August to October 2026. Now it's invite only, with agency pilots next.</li>
+  </ul>
+</div>
+<div class="item">
+  <h3><span>CognizanceX'26 website<span class="as">, Frontend lead, CHARUSAT University</span></span> <span class="when">Oct 2025 to Jan 2026</span></h3>
+  <ul><li>Led the frontend of the official website for the university's tech fest, with 30+ events on it.</li></ul>
+</div>
+<div class="item">
+  <h3><span>Sentiimenta AI<span class="as">, Automation architect and developer, internship</span></span> <span class="when">May to Jun 2025</span></h3>
+  <ul><li>Built AI automations for D2C brands using n8n, custom APIs and LLMs.</li></ul>
+</div>
+
+<h2>Projects</h2>
+<div class="item">
+  <h3><span><a href="https://blunder.guru">blunder.guru</a><span class="as">, live website</span></span></h3>
+  <p>Free chess game review that scores every move and tells you why. Works with chess.com, lichess and PGN files, and has a browser extension. <span class="tech">JavaScript, with Stockfish running in the browser.</span></p>
+</div>
+<div class="item">
+  <h3><span>Pharma ERP<span class="as">, client project</span></span></h3>
+  <p>Manufacturing ERP built to GMP rules, with e-signatures and an audit trail. Tracks stock lot by lot from goods receipt to dispatch, so a recall can be traced. <span class="tech">Python, Django.</span></p>
+</div>
+<div class="item">
+  <h3><span><a href="https://github.com/KirtanUgreja/d-design">d-design</a><span class="as">, open source</span></span></h3>
+  <p>Turns a short brief into a designed slide deck, as one HTML file that works offline. Checks every slide in a real browser. 250+ commits, with tests and CI. <span class="tech">Python, Next.js.</span></p>
+</div>
+<div class="item">
+  <h3><span>Chess AR<span class="as">, Android app</span></span></h3>
+  <p>Reads a real chessboard through the phone camera, follows the game and shows the best move on the board in AR. <span class="tech">Kotlin, Python, Stockfish.</span></p>
+</div>
+<div class="item">
+  <h3><span>Developer tools<span class="as">, open source</span></span></h3>
+  <p><a href="https://github.com/KirtanUgreja/jev-mail">Jev Mail</a>, an AI organizer for Gmail. <a href="https://github.com/KirtanUgreja/claude-notify">claude-notify</a>, alerts for when Claude Code is waiting for you. <a href="https://github.com/KirtanUgreja/shipsafe">ShipSafe</a>, security guardrails for AI coding agents.</p>
+</div>
+
+<h2>Skills</h2>
+<div class="skills">
+  <p><b>Languages:</b> Python, TypeScript, JavaScript, Kotlin</p>
+  <p><b>AI:</b> Claude, OpenAI and Gemini APIs, OpenRouter, Sarvam, ElevenLabs, AI agents, n8n</p>
+  <p><b>Web and backend:</b> React, Next.js, Tailwind CSS, three.js, FastAPI, Django, Node.js, PostgreSQL, Supabase</p>
+  <p><b>Testing and cloud:</b> Playwright, Vitest, Docker, GitHub Actions, Vercel, Render, Railway, Modal</p>
+</div>
+
+<h2>Education</h2>
+<div class="item"><h3><span>CHARUSAT University<span class="as">, B.Tech in Computer Engineering</span></span> <span class="when">2024 to 2027</span></h3></div>
+<div class="item"><h3><span>Parul University (PIETDS)<span class="as">, Diploma in Computer Science and Engineering</span></span> <span class="when">2021 to 2024</span></h3></div>
+</body>
+</html>

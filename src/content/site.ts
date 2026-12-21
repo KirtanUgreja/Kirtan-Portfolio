@@ -22,7 +22,7 @@ export const person = {
   githubLabel: 'github.com/KirtanUgreja',
   linkedin: 'https://www.linkedin.com/in/kirtan-ugreja/',
   linkedinLabel: 'linkedin.com/in/kirtan-ugreja',
-  resume: 'https://docs.google.com/document/d/1SkV4g3tMFXUgcVIN1pOgmoPpx2WZZq8vRhs8EzktfUk/export?format=pdf',
+  resume: '/kirtan-ugreja-resume.pdf',   // built from resume/resume.html
   kite: 'f-red',   // my kite: the near one on the home page, and the one you fly in the game
 };
 
