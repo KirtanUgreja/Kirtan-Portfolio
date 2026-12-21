@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   authors: [{ name: person.name, url: SITE }],
   creator: person.name,
+  verification: { google: 'Vsjehg4B-CBUgu99NIqP0n8zAzNaIEJ4vvBpjoPTtHQ' }, // Search Console; removing it un-verifies the site
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
 };
 

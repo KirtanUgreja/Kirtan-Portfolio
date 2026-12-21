@@ -3,7 +3,7 @@
 import type { Metadata } from 'next';
 import { education, experience, game, intro, person, projects, startup } from '@/content/site';
 
-export const SITE = 'https://kirtan-portfolio-sigma.vercel.app';
+export const SITE = 'https://kirtanugreja.me';
 export const UPDATED = '2026-12-21';   // when the content last changed (for the sitemap)
 export const url = (path: string) => (path === '/' ? `${SITE}/` : SITE + path);
 export const plain = (t: string) => t.replaceAll('**', '');

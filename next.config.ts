@@ -8,6 +8,13 @@ const nextConfig: NextConfig = {
         return [
             { source: '/swarvani', destination: '/startup', permanent: true },
             { source: '/llm.txt', destination: '/llms.txt', permanent: true },
+            // the old address sends every page to the same page on the real domain
+            {
+                source: '/:path*',
+                has: [{ type: 'host', value: 'kirtan-portfolio-sigma.vercel.app' }],
+                destination: 'https://kirtanugreja.me/:path*',
+                permanent: true,
+            },
         ];
     },
 };
