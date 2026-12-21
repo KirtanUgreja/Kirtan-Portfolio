@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
             {
                 source: '/:path*',
                 has: [{ type: 'host', value: 'kirtan-portfolio-sigma.vercel.app' }],
-                destination: 'https://kirtanugreja.me/:path*',
+                destination: 'https://www.kirtanugreja.me/:path*',
                 permanent: true,
             },
         ];
