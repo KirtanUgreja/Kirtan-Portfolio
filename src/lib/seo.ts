@@ -4,18 +4,18 @@ import type { Metadata } from 'next';
 import { education, experience, game, intro, person, projects, startup } from '@/content/site';
 
 export const SITE = 'https://www.kirtanugreja.me';
-export const UPDATED = '2026-12-21';   // when the content last changed (for the sitemap)
+export const UPDATED = '2026-12-21T23:00:00+05:30';   // when the content last changed; Google wants the time and zone too
 export const url = (path: string) => (path === '/' ? `${SITE}/` : SITE + path);
 export const plain = (t: string) => t.replaceAll('**', '');
 
 export const PAGES = {
   '/': {
     title: 'Kirtan Ugreja, AI Engineer and Co-founder of Swarvani AI',
-    description: 'Kirtan Ugreja is an AI engineer in Gujarat, India. He builds software end to end, co-founded Swarvani AI and is open to custom software projects.',
+    description: 'Portfolio of Kirtan Ugreja, an AI engineer in Gujarat, India, and co-founder of Swarvani AI. Projects, experience, résumé and contact.',
   },
   '/work': {
-    title: 'Projects and Experience',
-    description: 'Projects by Kirtan Ugreja: blunder.guru (free chess game review), a pharma ERP, d-design, Chess AR, SMS-GPT, Meeting Notes and more, plus his experience.',
+    title: 'Portfolio: Projects and Experience',
+    description: 'Projects by Kirtan Ugreja: blunder.guru (free chess game review), a pharma ERP, d-design, Chess AR, SMS-GPT, Meeting Notes and more, plus work experience.',
   },
   '/startup': {
     title: 'Swarvani AI: Client Meeting to Clickable Prototype',
@@ -54,18 +54,18 @@ const ME = `${SITE}/#person`, WEB = `${SITE}/#website`, ORG = `${SITE}/startup#o
 const uni = (name: string) => ({ '@type': 'CollegeOrUniversity', name });
 
 const me = {
-  '@type': 'Person', '@id': ME, name: person.name, givenName: 'Kirtan', familyName: 'Ugreja', url: url('/'),
-  email: `mailto:${person.email}`, jobTitle: 'AI Engineer and Co-founder', description: plain(intro.lead),
+  '@type': 'Person', '@id': ME, name: person.name, alternateName: ['Ugreja Kirtan', 'KirtanUgreja'], givenName: 'Kirtan', familyName: 'Ugreja', url: url('/'), mainEntityOfPage: { '@id': `${SITE}/#page` },
+  email: `mailto:${person.email}`, jobTitle: 'AI Engineer and Co-founder', description: `${person.name} is an AI engineer in Gujarat, India, and co-founder of Swarvani AI.`,
   address: { '@type': 'PostalAddress', addressRegion: 'Gujarat', addressCountry: 'IN' },
-  sameAs: [person.github, person.linkedin],
+  sameAs: [person.github, person.linkedin, 'https://huggingface.co/kirtanUgreja'],
   worksFor: { '@id': ORG }, affiliation: uni('CHARUSAT University'), alumniOf: uni('Parul University'),
   knowsAbout: ['Artificial intelligence', 'AI agents', 'Large language models', 'Web development', 'Custom software development', 'Cloud infrastructure', 'Automation'],
 };
 const org = {
-  '@type': 'Organization', '@id': ORG, name: startup.name, url: startup.href, description: startup.what, foundingDate: '2026-06',
+  '@type': 'Organization', '@id': ORG, name: startup.name, url: startup.href, logo: 'https://www.swarvani.com/icon.svg', description: startup.what, foundingDate: '2026-06',
   founder: [{ '@id': ME }, { '@type': 'Person', name: 'Dhrumil Patel', jobTitle: 'Co-founder, business and growth', sameAs: ['https://www.linkedin.com/in/itechdp/'] }],
 };
-const site = { '@type': 'WebSite', '@id': WEB, url: url('/'), name: person.name, inLanguage: 'en', publisher: { '@id': ME } };
+const site = { '@type': 'WebSite', '@id': WEB, url: url('/'), name: person.name, alternateName: ['Kirtan Ugreja Portfolio', 'kirtanugreja.me'], inLanguage: 'en', publisher: { '@id': ME } };
 
 export function jsonLd(path: Path) {
   const { title, description } = PAGES[path];
